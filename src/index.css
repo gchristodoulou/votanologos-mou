@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme {
+  --color-leaf-50: #f1f6ef; --color-leaf-100: #dfeadb; --color-leaf-200: #bfd5b7;
+  --color-leaf-500: #4f7f55; --color-leaf-600: #3d6b45; --color-leaf-700: #2f5d3a; --color-leaf-900: #1d3a25;
+  --color-cream: #f6f3ea; --color-clay: #b5653a;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+html, body, #root { min-height: 100%; }
+body { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+.safe-bottom { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+.safe-top { padding-top: max(0.75rem, env(safe-area-inset-top)); }
